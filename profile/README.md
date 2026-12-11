@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://avatars.githubusercontent.com/u/148205916?v=4&amp;s=192" alt="" width="96" height="96">
+  <img src="./assets/logo.png" alt="" width="96" height="96">
   <h1>Christen am Güterplatz</h1>
   <p>Christliche Gemeinde in Frankfurt am Main</p>
   <p>
